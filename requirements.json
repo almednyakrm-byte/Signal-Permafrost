@@ -1,0 +1,42 @@
+{
+  "project_type": "scientific research",
+  "modules": [
+    "data_collection",
+    "signal_processing",
+    "permafrost_analysis",
+    "research_publications",
+    "team_management"
+  ],
+  "pages": [
+    "home",
+    "research_overview",
+    "data_visualization",
+    "publications",
+    "team_members",
+    "login",
+    "register",
+    "profile",
+    "admin_dashboard"
+  ],
+  "permissions": {
+    "guest": [
+      "home",
+      "research_overview",
+      "publications"
+    ],
+    "user": [
+      "home",
+      "research_overview",
+      "data_visualization",
+      "publications",
+      "profile"
+    ],
+    "admin": [
+      "admin_dashboard",
+      "data_collection_management",
+      "research_publications_management",
+      "team_management",
+      "user_management"
+    ]
+  }
+}
